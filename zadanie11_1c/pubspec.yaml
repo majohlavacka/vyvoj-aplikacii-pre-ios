@@ -1,0 +1,32 @@
+name: favorite_places
+description: "Favorite Places – Flutter aplikácia s Riverpod, flutter_map (OpenStreetMap) a SQLite."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+# Verzie balíkov ponechajte tak, ako ich pridal príkaz `flutter pub add`
+# vo vašom projekte (ten vyberie verzie kompatibilné s vaším Flutter SDK).
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: any
+  uuid: any
+  image_picker: any
+  location: any
+  flutter_map: any
+  latlong2: any
+  geocoding: any
+  sqflite: any
+  path: any
+  path_provider: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

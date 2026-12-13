@@ -1,0 +1,8 @@
+Iba ak testujete na iOS: do ios/Runner/Info.plist vložte dovnútra hlavného <dict>:
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Aplikácia potrebuje polohu na uloženie miesta.</string>
+<key>NSCameraUsageDescription</key>
+<string>Aplikácia potrebuje fotoaparát na odfotenie miesta.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Aplikácia potrebuje prístup k fotografiám.</string>
